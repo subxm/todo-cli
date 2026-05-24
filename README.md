@@ -1,11 +1,11 @@
-# ✅ TodoCLI — A Beautiful Persistent Task Manager
+# TodoCLI — A Beautiful Persistent Task Manager
 
 A polished command-line todo app built with Python, Typer, Rich, and SQLite.  
 Create tasks, set priorities, track due dates, and never lose your data between sessions.
 
 ---
 
-## 🚀 Quick Start (Fresh Machine)
+## Quick Start (Fresh Machine)
 
 ### Prerequisites
 - Python 3.10 or later
@@ -46,7 +46,7 @@ That's it. The SQLite database (`todos.db`) is created automatically on first ru
 
 ---
 
-## 📖 Commands
+## Commands
 
 | Command | Description |
 |---|---|
@@ -75,12 +75,12 @@ python main.py update 3 --priority low --due ""   # also clears the due date
 
 ---
 
-## ✨ Features Beyond Basic CRUD
+## Features Beyond Basic CRUD
 
-- **Priority levels** (High 🔴 / Medium 🟡 / Low 🟢) with colour-coded display
+- **Priority levels** (High / Medium / Low) with colour-coded display
 - **Due date tracking** with visual warnings:
-  - ⚠ Red   → overdue (past due date, not yet done)
-  - 📅 Yellow → due today
+  - Red   → overdue (past due date, not yet done)
+  - Yellow → due today
   - Cyan     → upcoming
 - **Smart sort**: pending first, then by due date, then by priority
 - **Search/filter** across title and description
@@ -89,7 +89,7 @@ python main.py update 3 --priority low --due ""   # also clears the due date
 
 ---
 
-## 🗂 Project Structure
+## Project Structure
 
 ```
 todo-cli/
@@ -104,7 +104,7 @@ todo-cli/
 
 ---
 
-## 💾 Persistence
+## Persistence
 
 Data is stored in `todos.db` (SQLite) in the project directory.  
 Close the terminal, restart your machine — your todos will still be there.
